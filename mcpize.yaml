@@ -1,0 +1,6 @@
+name: api-response-cost-analyzer-api
+description: "API 응답 크기 자동 분석 + GPT-4/Claude/Gemini 비용 실시간 계산"
+version: 1
+runtime: typescript
+entry: src/index.js
+mcpPath: /mcp
